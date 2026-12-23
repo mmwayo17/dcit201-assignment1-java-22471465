@@ -70,6 +70,19 @@ Details: Reg: VB-4395-27 | Capacity25 | Company: Greyhound | Wifi Available: tru
 Fare: 38.0
 ------------------------------
 
+3) ID: HE-200 | Name: Kofi Someguy | Role: Hourly | Pay: 2000.0
+----------------------------------
+ID: CE-360 | Name: Issah Tairu | Role: Commission | Pay: 5002.5
+----------------------------------
+ID: IE-003 | Name: Ama Isagirl | Role: intern | Pay: 1500.0
+----------------------------------
+Total Payroll: 8502.5
+Bonus 1: 150.0
+Bonus 2: 300.0
+
+Kofi Someguy: 20
+Issah Tairu: 10
+Ama Isagirl: Is on a fixed salary
 
 
 
@@ -84,7 +97,7 @@ If balance where made public, it would directly accessable and this would enable
                     \
                     VipBus
 
-Error:
+- Error:
 Exception in thread "main" java.lang.IncompatibleClassChangeError: class Taxi overrides final method Vehicle.getRegistrationNumber()Ljava/lang/String;
         at java.base/java.lang.ClassLoader.defineClass1(Native Method)
         at java.base/java.lang.ClassLoader.defineClass(Unknown Source)
@@ -97,6 +110,11 @@ Exception in thread "main" java.lang.IncompatibleClassChangeError: class Taxi ov
         at VehicleTest.main(VehicleTest.java:4)
 
 There error occured because we tried to override a final method which are constants hence cannot be changed anywhere in the code after they have been defined.
+
+
+3) - The calculateBonus() methods in Payroll show compile-time polymorphism.
+- Overrinding the getRole() method in each of the sub-classes showed runtime polymorphism along with overriding calculatePay() in CommissionEmployee and HourlyEmployee.
+- Since each employee ovarrides the getRole() method in Employee with thier respective Role each employee ends up printing the correct role.
 
 AI USAGE:
 

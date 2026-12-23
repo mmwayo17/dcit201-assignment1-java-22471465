@@ -74,7 +74,7 @@ public class MoMoWallet{
     @Override 
     public String toString() {
         return (
-            this.ownerName+ " ("+ this.phoneNumber.substring(0, 2)+"***"+this.phoneNumber.substring(7)+ "): GHS "+ String.format("%.2f",this.balance)
+            this.ownerName+ " ("+ this.phoneNumber.substring(0, 3)+"****"+this.phoneNumber.substring(7)+ "): GHS "+ String.format("%.2f",this.balance)
         );
     }
 }
