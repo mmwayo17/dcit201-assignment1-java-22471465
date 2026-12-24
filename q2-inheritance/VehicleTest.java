@@ -1,3 +1,5 @@
+//Name: Wayo Seini Mbiganso Munkaila  ID: 22471465 Question 2
+
 public class VehicleTest {
     public static void main(String[] args) {
         Trotro trotro = new Trotro("TR-1234-56", 12, 5, "Madina");
