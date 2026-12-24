@@ -7,13 +7,20 @@ ID: 22471465
 Link: https://github.com/mmwayo17/dcit201-assignment1-java-22471465
 
 HOW TO RUN EACH QUESTION
-1) If using vs code enter into the question folder Eg.q1-encapsulation. Click on the file containing the main function and run it using the run java button found at the top right corner. Note you must have the java extention installed.
-2) If using intellij, I do not know how to run it I use vs code.
-3) Follow this for all questions.
+Note: These steps are for all the questions in this repo and are meant to be followed in vs code.
+1) Enter into the question folder Eg.q1-encapsulation. 
+2) Click on the file containing the main function and run it using the run java button found at the top right corner. 
+Note: You must have the java extention installed.
+List of main classes for all questions
+q1- WalletTest.java
+q2- VehicleTest.java
+q3- PayrollTest.java
+q4- NotificationTest.java
 
 Alternative:
-1) You can run each file by first cd into the question directory eg. cd q2-inheritance.
-2) You can then compile your main file into a .class file using the command javac <filename>.java and then running it using the command java <filename>.
+1) You can run each file by first cd into the question directory in the terminal. eg. cd q2-inheritance.
+2) You can then compile your main file into a .class file using the command javac <filename>.java (eg. javac WalletTest.java).
+3) Next run it using the command java <filename> (eg. java WalletTest).
 NOTE: For this to work you must have a java compiler installed on your pc.
 
 COPY OF EACH OUTPUT:
@@ -85,6 +92,27 @@ Issah Tairu: 10
 Ama Isagirl: Is on a fixed salary
 
 
+4) Channel: SMS | Recipient: 0244758925 | Message: You have zero ghana cedis in y... | Cost: 0.0
+----------------------
+
+Channel: Email | Recipient: kofi@gmail.com | Message: I have no mouth but i must scr... | Cost: 0.0
+----------------------
+
+Channel: Push | Recipient: tok_kofi12378956 | Message: I'm just a man. | Cost: 0.0
+----------------------
+
+Failed to send message.
+----------------------
+
+Failed to send message.
+----------------------
+
+Total Cost: 0.05
+SMS Scheduled for 2020-12-25
+Email Scheduled for 2020-12-25
+Email Scheduled for 2020-12-25
+SMS Scheduled for 2020-12-25
+
 
 README ANSWERS:
 1) The class has no setBalance in order to not buy pass some transactional constraits like being to deposit money or reduce balance without having the pin. It has no getPin() since we want the pin to remain private without anyone being able to access it easily and know the value.
@@ -116,5 +144,9 @@ There error occured because we tried to override a final method which are consta
 - Overrinding the getRole() method in each of the sub-classes showed runtime polymorphism along with overriding calculatePay() in CommissionEmployee and HourlyEmployee.
 - Since each employee ovarrides the getRole() method in Employee with thier respective Role each employee ends up printing the correct role.
 
-AI USAGE:
+4) - Cannot instantiate the type Notification;
+This error is due to Notification being an abstract class which are not allowed to be instantiated directly.
+- Notification is an abstract class since we wanted other classes to inherite a certain structure which included a constructor whislt Schedulable contained just one method we wanted to define and since a class can only inherite one abstract class it was made an interface.
 
+AI USAGE:
+AI was used to look up certain in-built function names and how to use them in order to develop some of the classes based on conditions asked in the question.
